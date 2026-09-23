@@ -14,12 +14,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
-            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -28,10 +24,14 @@
               "RelativeDocumentMoniker": "LzD_StationsCustomRanges\\LzD_StationsCustomRanges.cs",
               "ToolTip": "C:\\Users\\ianlo\\Documents\\code\\valheim-mods\\LzD_StationsCustomRanges\\LzD_StationsCustomRanges\\LzD_StationsCustomRanges.cs",
               "RelativeToolTip": "LzD_StationsCustomRanges\\LzD_StationsCustomRanges.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAgwA4AAAAwAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-14T18:24:04.037Z",
+              "WhenOpened": "2026-09-23T09:13:48.865Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
             }
           ]
         }

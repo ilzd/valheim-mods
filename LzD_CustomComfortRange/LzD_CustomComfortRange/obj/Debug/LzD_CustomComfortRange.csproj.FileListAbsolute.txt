@@ -1,0 +1,12 @@
+C:\Users\ianlo\Documents\code\valheim-mods\LzD_CustomConfortRange\LzD_CustomComfortRange\bin\Debug\LzD_CustomComfortRange.dll
+C:\Users\ianlo\Documents\code\valheim-mods\LzD_CustomConfortRange\LzD_CustomComfortRange\bin\Debug\LzD_CustomComfortRange.pdb
+C:\Users\ianlo\Documents\code\valheim-mods\LzD_CustomConfortRange\LzD_CustomComfortRange\bin\Debug\0Harmony.dll
+C:\Users\ianlo\Documents\code\valheim-mods\LzD_CustomConfortRange\LzD_CustomComfortRange\bin\Debug\assembly_valheim.dll
+C:\Users\ianlo\Documents\code\valheim-mods\LzD_CustomConfortRange\LzD_CustomComfortRange\bin\Debug\BepInEx.dll
+C:\Users\ianlo\Documents\code\valheim-mods\LzD_CustomConfortRange\LzD_CustomComfortRange\bin\Debug\UnityEngine.CoreModule.dll
+C:\Users\ianlo\Documents\code\valheim-mods\LzD_CustomConfortRange\LzD_CustomComfortRange\bin\Debug\UnityEngine.dll
+C:\Users\ianlo\Documents\code\valheim-mods\LzD_CustomConfortRange\LzD_CustomComfortRange\obj\Debug\LzD_CustomComfortRange.csproj.AssemblyReference.cache
+C:\Users\ianlo\Documents\code\valheim-mods\LzD_CustomConfortRange\LzD_CustomComfortRange\obj\Debug\LzD_CustomComfortRange.csproj.CoreCompileInputs.cache
+C:\Users\ianlo\Documents\code\valheim-mods\LzD_CustomConfortRange\LzD_CustomComfortRange\obj\Debug\LzD_Cust.429E0021.Up2Date
+C:\Users\ianlo\Documents\code\valheim-mods\LzD_CustomConfortRange\LzD_CustomComfortRange\obj\Debug\LzD_CustomComfortRange.dll
+C:\Users\ianlo\Documents\code\valheim-mods\LzD_CustomConfortRange\LzD_CustomComfortRange\obj\Debug\LzD_CustomComfortRange.pdb

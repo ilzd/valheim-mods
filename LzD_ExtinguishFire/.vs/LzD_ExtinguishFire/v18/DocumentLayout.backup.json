@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ianlo\\Documents\\code\\valheim-mods\\LzD_ExtinguishFire\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{53F58781-0F9B-4E4F-AF7C-5ECD9941E286}|LzD_ExtinguishFire\\LzD_ExtinguishFire.csproj|c:\\users\\ianlo\\documents\\code\\valheim-mods\\lzd_extinguishfire\\lzd_extinguishfire\\lzd_extinguishfire.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53F58781-0F9B-4E4F-AF7C-5ECD9941E286}|LzD_ExtinguishFire\\LzD_ExtinguishFire.csproj|solutionrelative:lzd_extinguishfire\\lzd_extinguishfire.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LzD_ExtinguishFire.cs",
+              "DocumentMoniker": "C:\\Users\\ianlo\\Documents\\code\\valheim-mods\\LzD_ExtinguishFire\\LzD_ExtinguishFire\\LzD_ExtinguishFire.cs",
+              "RelativeDocumentMoniker": "LzD_ExtinguishFire\\LzD_ExtinguishFire.cs",
+              "ToolTip": "C:\\Users\\ianlo\\Documents\\code\\valheim-mods\\LzD_ExtinguishFire\\LzD_ExtinguishFire\\LzD_ExtinguishFire.cs",
+              "RelativeToolTip": "LzD_ExtinguishFire\\LzD_ExtinguishFire.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA4AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-15T11:30:29.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c3d4e5f6-a7b8-9012-cdef-ab3456789012}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

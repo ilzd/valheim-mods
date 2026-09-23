@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ianlo\\Documents\\code\\valheim-mods\\LzD_PingsCustomDurations\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{58CC7EF2-BB1A-49B2-A952-7B00EAB24BF5}|LzD_PingsCustomDurations\\LzD_PingsCustomDurations.csproj|c:\\users\\ianlo\\documents\\code\\valheim-mods\\lzd_pingscustomdurations\\lzd_pingscustomdurations\\lzd_pingscustomdurations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58CC7EF2-BB1A-49B2-A952-7B00EAB24BF5}|LzD_PingsCustomDurations\\LzD_PingsCustomDurations.csproj|solutionrelative:lzd_pingscustomdurations\\lzd_pingscustomdurations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LzD_PingsCustomDurations.cs",
+              "DocumentMoniker": "C:\\Users\\ianlo\\Documents\\code\\valheim-mods\\LzD_PingsCustomDurations\\LzD_PingsCustomDurations\\LzD_PingsCustomDurations.cs",
+              "RelativeDocumentMoniker": "LzD_PingsCustomDurations\\LzD_PingsCustomDurations.cs",
+              "ToolTip": "C:\\Users\\ianlo\\Documents\\code\\valheim-mods\\LzD_PingsCustomDurations\\LzD_PingsCustomDurations\\LzD_PingsCustomDurations.cs",
+              "RelativeToolTip": "LzD_PingsCustomDurations\\LzD_PingsCustomDurations.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-15T11:40:10.666Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c3d4e5f6-a7b8-9012-cdef-ab3456789012}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

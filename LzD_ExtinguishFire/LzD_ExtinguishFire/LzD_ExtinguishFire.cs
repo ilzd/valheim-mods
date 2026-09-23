@@ -12,7 +12,7 @@ namespace LzD_ExtinguishFire
     {
         public const string modID = "lzd_extinguishfire";
         public const string modName = "LzD Extinguish Fire";
-        public const string modVersion = "1.0.0";
+        public const string modVersion = "1.0.1";
 
         private readonly Harmony harmony = new Harmony(modID);
 
